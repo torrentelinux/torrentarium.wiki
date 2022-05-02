@@ -7,4 +7,8 @@ Vaya a Google Play Store, busque y descargue la aplicación "[TCP/UDP Test Tool]
 Desde la pantalla principal de "TCP/UDP Test Tool" presione el botón __{TCP CLIENT}__.<br>
 Luego tiene que ajustar el comportamiento de la prueba, entonces, seleccione el botón "tres puntos verticales" que se encuentra a su derecha, parte superior. Le va a aparecer un menú contextual. Seleccione "Settings".<br>
 ![tserver01c](https://user-images.githubusercontent.com/21251195/166343686-10cac327-31c6-482e-ac6b-8660a2c4b004.png)
-Observe en la imagen superior y active los controles que aparecen en dicha imágen.<br>
+<br>Observe en la imagen superior y active los controles que aparecen en dicha imágen.<br>
+Ahora las demás opciones:<br>
+![tserver01d](https://user-images.githubusercontent.com/21251195/166344189-11f2631a-71b3-4e31-a152-8cb74318aa99.png)
+<br>
+
