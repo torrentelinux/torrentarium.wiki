@@ -4,7 +4,7 @@ Haga clic sobre el siguiente enlace para descargar el fichero [TServer.zip](http
 ![TServer en ejecución](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/NetBeans/tserver-01.png)
 Para consultar la hora del sistema tiene que hacerlo, por ejemplo, desde un celular/tablet con Android.<br>
 Vaya a Google Play Store, busque y descargue la aplicación "[TCP/UDP Test Tool](https://play.google.com/store/apps/details?id=jp.gr.java_conf.tcp_udp_testtool)" e instálelo en su celular/tablet. Puede ser cualquier otra aplicación similar a la mencionada.<br>
-Desde la pantalla principal de "TCP/UDP Test Tool" presione el botón <<TCP CLIENT>>
+Desde la pantalla principal de "TCP/UDP Test Tool" presione el botón [[TCP CLIENT]]
 Luego tiene que ajustar el comportamiento de la prueba, entonces, seleccione el botón "tres puntos verticales" que se encuentra a su derecha, parte superior. Le va a aparecer un menú contextual. Seleccione "Settings".
 ![tserver01c](https://user-images.githubusercontent.com/21251195/166343686-10cac327-31c6-482e-ac6b-8660a2c4b004.png)
 
