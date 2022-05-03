@@ -1,6 +1,7 @@
 **TServer** es un servidor de tiempo escrito en lenguaje Java.<br>
 Se ha utilizado como herramienta de desarrollo a NetBeans IDE para Windows.<br>
-Gráfico que describe el uso que se le puede dar a esta aplicación:<br>
+El código fuente puede ser leído [desde aquí](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/NetBeans/TServer/TServer.java).
+<br>Gráfico que describe el uso que se le puede dar a esta aplicación:<br>
 ![tserver-02](https://user-images.githubusercontent.com/21251195/166391478-2c8586ee-b863-4d5f-b303-23604fba2d58.png)
 <br>
 Haga clic sobre el siguiente enlace para descargar el fichero [TServer.zip](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/NetBeans/TServer.zip) y presione el botón "Download".<br>
