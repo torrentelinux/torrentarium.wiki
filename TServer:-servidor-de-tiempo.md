@@ -11,4 +11,6 @@ Luego tiene que ajustar el comportamiento de la prueba, entonces, seleccione el 
 Ahora las demás opciones:<br>
 ![tserver01d](https://user-images.githubusercontent.com/21251195/166344189-11f2631a-71b3-4e31-a152-8cb74318aa99.png)
 <br>
+Ahora es momento de establecer la 1º conexión al servidor TServer. Donde dice "Target IP" escriba la IP de TServer y en "Target port" ponga 337.
+
 
