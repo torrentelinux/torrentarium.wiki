@@ -4,6 +4,9 @@ Gráfico que describe el uso que se le puede dar a esta aplicación:<br>
 ![tserver-02](https://user-images.githubusercontent.com/21251195/166391478-2c8586ee-b863-4d5f-b303-23604fba2d58.png)
 <br>
 Haga clic sobre el siguiente enlace para descargar el fichero [TServer.zip](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/NetBeans/TServer.zip) y presione el botón "Download".<br>
+Siendo administrador del sistema, abra una consola de comandos y ubicarse en el directorio 'TServer' mediante el siguiente comando:<br>
+`cd \base\Proyecto\NetBeans\TServer`<br>
+
 ![TServer en ejecución](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/NetBeans/tserver-01.png)
 Para consultar la hora del sistema tiene que hacerlo, por ejemplo, desde un celular/tablet con Android.<br>
 Vaya a Google Play Store, busque y descargue la aplicación "[TCP/UDP Test Tool](https://play.google.com/store/apps/details?id=jp.gr.java_conf.tcp_udp_testtool)" e instálelo en su celular/tablet. Puede ser cualquier otra aplicación similar a la mencionada.<br>
