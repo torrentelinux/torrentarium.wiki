@@ -14,5 +14,5 @@ Ahora las demás opciones:<br>
 Ahora es momento de establecer la 1º conexión al servidor TServer. Donde dice "Target IP" escriba la IP de TServer y en "Target port" ponga 337. Por último presione el botón __{CONNECT}__<br>
 ![tserver01e](https://user-images.githubusercontent.com/21251195/166344675-92e43c4c-6d6a-429b-bb98-4194f292c631.png)
 <br>
-
-
+En el último renglón de abajo escriba _hora_ y presione el botón __{SEND}__ para consultar la hora del servidor TServer.<br>
+El servidor devolverá el mensaje que comienza por "Tiempo actual:", ver imágen superior.<br>
