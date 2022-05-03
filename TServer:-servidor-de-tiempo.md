@@ -7,7 +7,7 @@ El código fuente puede ser leído [desde aquí](https://github.com/torrentelinu
 Haga clic sobre el siguiente enlace para descargar el fichero [TServer.zip](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/NetBeans/TServer.zip) y presione el botón "Download".<br>
 Siendo administrador del sistema, abra una consola de comandos y ubicarse en el directorio 'TServer' mediante el siguiente comando:<br>
 `cd \base\Proyecto\NetBeans\TServer`<br>
-Para conocer la dirección IP de su adaptador de red inalámbrica, ejecute el comando ipconfig, por ejemplo:<br>
+Para conocer la dirección IP de su adaptador de red inalámbrica, ejecute el comando _ipconfig_, por ejemplo:<br>
 <br>
 `c:\base\Proyecto\NetBeans\TServer>ipconfig|find "LAN"&&ipconfig|find "IPv4"`<br>
 `Adaptador de LAN inalámbrica TPLinkWiFi:`<br>
