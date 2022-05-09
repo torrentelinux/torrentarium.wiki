@@ -21,7 +21,7 @@ En este caso, la computadora cuenta con varias tarjetas de redes, se elije la 1r
 Ejecute la siguiente orden, recuerde que tiene que estar instalado Java JVM en su computadora:<br>
 `java -jar dist\TServer.jar 337`<br>
 Ver en la siguiente imágen:<br>
-![TServer en ejecución](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/NetBeans/tserver-01.png)
+![TServer en ejecución](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/NetBeans/tserver-03.png)
 Para consultar la hora del sistema tiene que hacerlo, por ejemplo, desde un celular/tablet con Android.<br>
 Vaya a Google Play Store, busque y descargue la aplicación "[TCP/UDP Test Tool](https://play.google.com/store/apps/details?id=jp.gr.java_conf.tcp_udp_testtool)" e instálelo en su celular/tablet. Puede ser cualquier otra aplicación similar a la mencionada.<br>
 Desde la pantalla principal de "TCP/UDP Test Tool" presione el botón __{TCP CLIENT}__.<br>
