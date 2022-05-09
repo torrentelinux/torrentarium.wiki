@@ -42,3 +42,4 @@ Es compatible con versiones más recientes de Embarcadero RadStudio.<br>
 Ver en la siguiente imágen:<br>
 ![ClienteTCP en ejecución.](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/RadStudio10.2/ClienteTCP-01.png)
 <br>
+Haga [clic aquí](https://github.com/torrentelinux/torrentarium/tree/master/base/Proyecto/RadStudio10.2/ClienteTCP) para leer el código fuente.<br>
