@@ -38,7 +38,7 @@ En el último renglón de abajo escriba _hora_ y presione el botón __{SEND}__ p
 El servidor devolverá el mensaje que comienza por "Tiempo actual:", ver imágen superior.<br>
 Para consultar la hora desde una aplicación de Windows puede utilizar ClienteTCP.exe que se encuentra en ClienteTCP.zip (https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/RadStudio10.2/ClienteTCP.zip) y ClienteTCPv1.zip (https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/RadStudio2010/ClienteTCPv1.zip)<br>
 Contiene el ejecutable, el proyecto para Embarcadero RAD Studio 2010 (ClienteTCPv1) y 10.2 (ClienteTCP) y todo su código fuente en lenguaje C++.<br>
-Es compatible con versiones más recientes de Embarcadero RAD Studio.<br>
+Es compatible con versiones más recientes de [Embarcadero RAD Studio](https://www.embarcadero.com/es/products/rad-studio/start-for-free).<br>
 Ver en las siguientes imágenes:<br>
 ![ClienteTCP en ejecución.](https://github.com/torrentelinux/torrentarium/blob/master/base/Proyecto/RadStudio10.2/ClienteTCP-02.png)
 <br>
