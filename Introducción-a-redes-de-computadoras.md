@@ -36,11 +36,17 @@ target="_blank">leer aquí</a>.</li>
 <li>Una puerta de enlace de RAS como servidor VPN de un solo
 inquilino: <a
 href="https://learn.microsoft.com/es-es/windows-server/remote/remote-access/vpn/vpn-top"
-target="_blank" moz-do-not-send="true">leer aquí</a>.<br>
+target="_blank" moz-do-not-send="true">leer aquí</a>.</li>
+<li>Archivo ayuda de Radmin (<a href="https://www.radmin.com"
+target="_blank" moz-do-not-send="true">Famatech</a>):
+descargar desde aquí <a
+href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/Radmin30es.chm"
+target="_blank" moz-do-not-send="true">Radmin30es.chm</a>.<br>
 </li>
 </ol>
 <br>
 <hr width="100%" size="2"><a href="https://github.com/torrentelinux"
 target="_blank">Eugenio Martínez</a> * Redes de computadoras *
 Junio de 2023.<br>
-<br>
+
+
