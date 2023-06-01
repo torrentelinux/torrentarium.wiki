@@ -45,8 +45,8 @@ target="_blank" moz-do-not-send="true">Famatech</a>):
 descargar desde aquí <a
 href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/Radmin30es.chm"
 target="_blank" moz-do-not-send="true">Radmin30es.chm</a>.</li>
-<li>Libro <font face="Courier New, Courier, monospace">Los
-protocolos de comunicaciones</font> (Eugenio Martínez):
+<li>Libro <i><font face="Courier New, Courier, monospace">Los
+protocolos de comunicaciones</font></i> (Eugenio Martínez):
 descargar <a
 href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/protocolos-2022.pdf"
 target="_blank" moz-do-not-send="true">desde aquí</a>.</li>
