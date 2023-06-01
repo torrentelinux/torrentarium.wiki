@@ -8,14 +8,17 @@
 <br>
 <br>
 <h2 class="title">Red privada virtual (RPV)</h2>
-(Virtual private network (VPN)) <br>
+<h4 class="title">Conexiones seguras entre equipos informáticos<br>
+</h4>
+<br>
+VPN quiere decir, en inglés, <i>Virtual private network</i>.<br>
 Es una red que conecta una o más computadoras hacia una red más
 grande, como una red comercial, que usa Internet.<br>
 </div>
 Las comunicaciones en una VPN están encriptadas, por lo que sólo las
 personas autorizadas tienen acceso a ella.<br>
 <br>
-Una red privada virtual (VPN) es una sesión cifrada entre el cliente
+Una red privada virtual (RPV) es una sesión cifrada entre el cliente
 y el servidor remoto al que está conectado. El servidor remoto puede
 actuar como enrutador, enviando los paquetes recibidos del cliente
 en su adaptador de red pública a una red segura e independiente
@@ -41,12 +44,14 @@ target="_blank" moz-do-not-send="true">leer aquí</a>.</li>
 target="_blank" moz-do-not-send="true">Famatech</a>):
 descargar desde aquí <a
 href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/Radmin30es.chm"
-target="_blank" moz-do-not-send="true">Radmin30es.chm</a>.<br>
-</li>
+target="_blank" moz-do-not-send="true">Radmin30es.chm</a>.</li>
+<li>Libro <font face="Courier New, Courier, monospace">Los
+protocolos de comunicaciones</font> (Eugenio Martínez):
+descargar <a
+href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/protocolos-2022.pdf"
+target="_blank" moz-do-not-send="true">desde aquí</a>.</li>
 </ol>
 <br>
 <hr width="100%" size="2"><a href="https://github.com/torrentelinux"
 target="_blank">Eugenio Martínez</a> * Redes de computadoras *
 Junio de 2023.<br>
-
-
