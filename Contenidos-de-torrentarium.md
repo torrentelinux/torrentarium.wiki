@@ -1,3 +1,3 @@
 Welcome to the torrentarium wiki!<br>
-El servidor de tiempo [TServer](https://github.com/torrentelinux/torrentarium/wiki/TServer:-servidor-de-tiempo).
-Introducción a redes de computadoras. [Ingrese aquí](https://github.com/torrentelinux/torrentarium/wiki/Introducci%C3%B3n-a-redes-de-computadoras).
+El servidor de tiempo [TServer](https://github.com/torrentelinux/torrentarium/wiki/TServer:-servidor-de-tiempo).<br>
+Introducción a redes de computadoras. [Ingrese aquí](https://github.com/torrentelinux/torrentarium/wiki/Introducci%C3%B3n-a-redes-de-computadoras).<br>
