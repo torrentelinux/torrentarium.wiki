@@ -37,7 +37,7 @@ conexión cifrada a través de Internet.<br>
 Esta es una descripción simplificada de cómo funciona una RPV:<br>
 <br>
 <br>
-<div align="center"><img alt="" src="rpv-funcio.png" title="Cómo
+<div align="center"><img alt="" src="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/rpv-funcio.png" title="Cómo
 funciona una red privada virtual." width="730" border="2"
 height="452"><br>
 </div>
