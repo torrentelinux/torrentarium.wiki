@@ -9,7 +9,7 @@
 <br>
 <h2 class="title">Red privada virtual (RPV)</h2>
 <h4 class="title">Conexiones seguras entre equipos informáticos<img
-src="vpn-logotipo02.jpg" alt="" width="250" height="240"
+src="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/vpn-logotipo02.jpg" alt="" width="250" height="240"
 align="right"><br>
 </h4>
 <br>
