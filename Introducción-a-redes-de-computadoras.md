@@ -38,8 +38,7 @@ Esta es una descripción simplificada de cómo funciona una RPV:<br>
 <br>
 <br>
 <div align="center"><img alt="" src="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/rpv-funcio.png" title="Cómo
-funciona una red privada virtual." width="730" border="2"
-height="452"><br>
+funciona una red privada virtual." width="730" border="2" height="452"><br>
 </div>
 <br>
 Cuando un usuario se conecta a una RPV, se crea un "túnel". Este
@@ -53,7 +52,28 @@ Aunque todo suena muy complicado, en lo que respecta al usuario,
 este proceso es tan simple como iniciar sesión. El proveedor de RPV
 elegido se encarga del resto.<br>
 <br>
-<h2> Referencias:</h2>
+<h2>¿Cuándo utilizar una RPV?</h2>
+    Si la privacidad es importante para Usted, debe usar una RPV cada
+    vez que se conecte a Internet.<br>
+    Una aplicación RPV se ejecuta en segundo plano en su dispositivo
+    para que no se interponga mientras usa otras aplicaciones, transmite
+    contenido y navega por Internet.<br>
+    Y tendrá la tranquilidad de saber que su privacidad siempre está
+    protegida.<br>
+    Pero aquí hay algunas situaciones en las que una RPV es
+    especialmente útil:<br>
+    <ul>
+      <li>Mientras se viaja.</li>
+      <li>Mientras se transmite.</li>
+      <li>Mientras estás en un Wi-Fi público.</li>
+      <li>Mientras se juega.</li>
+      <li>Mientras se compra en línea.</li>
+      <li>Mientras se hacen operaciones financieras, bancarias,
+        bursátiles.</li>
+      <li>Mientras se comparten archivos.</li>
+    </ul>
+<br>
+<h2>Referencias:</h2>
 <ol>
 <li>Windows Help and Support: Configure a remote access VPN
 Server, O. S. Windows Server 2008 Standard.</li>
@@ -76,7 +96,9 @@ href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/
 target="_blank" moz-do-not-send="true">desde aquí</a>.</li>
 <li>VPNs: Your personal tunnel to privacy: <a
 href="https://www.emsisoft.com/en/blog/27485/vpn-privacy-2/"
-target="_blank">leer aquí</a>.<br>
+target="_blank">leer aquí</a>.</li>
+<li>Windows service: <a href="https://en.wikipedia.org/wiki/Windows_service" target="_blank">leer aquí</a>.</li>
+<li>What is a VPN ?: <a href="https://www.expressvpn.com/what-is-vpn" target="_blank">leer aquí.</a><br>
 </li>
 </ol>
 <br>
