@@ -110,6 +110,7 @@ disponible sólo para los usuarios internos.<br>
 <br>
 <h2>Glosario:</h2>
 <a name="Extranet"></a>Extranet: <i>Red externa</i>.<br>
+<a name="IETF"></a>IETF: <i>Internet Engineering Task Force</i>.<br>
 LAN: <i>Local area network</i>.<br>
 <a name="RAL"></a>RAL: <i>Red de área local</i>.<br>
 RPV: <i>Red privada virtual</i>.<br>
