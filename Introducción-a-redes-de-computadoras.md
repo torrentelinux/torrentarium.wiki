@@ -73,6 +73,48 @@ elegido se encarga del resto.<br>
       <li>Mientras se comparten archivos.</li>
     </ul>
 <br>
+ <h2> Tipos de RPV</h2>
+<p>Observe en el siguiente gráfico:<br>
+</p>
+<div align="center"><img moz-do-not-send="true" src="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/esquema-02.png"
+alt="Alcance de una RPV" title="Alcance de una RPV." width="496"
+height="310"><br>
+</div>
+En el caso de una <b>RPV privada y local</b>, una empresa que tiene
+un número pequeño de oficinas remotas, que desea conectarlas a todas
+ellas para convertirlas en una única red puede usar este tipo de
+conexión.<br>
+Se establece una conexión perfecta entre todas las ramas remotas de
+la empresa, lo que ayuda a compartir sistemas y recursos de red.<br>
+Esto da la sensación de que todas las diferentes redes de las
+diversas ramas son una única red.<br>
+Y por último, para el caso de una <b>RPV privada y externa</b>, una
+empresa puede desear conectarse con la red de su socio.<br>
+La <a href="#RAL">RAL</a> de una compañía está conectada con la RAL
+de otra compañía para compartir cierta información entre las
+empresas para mejores relaciones y procesos comerciales.<br>
+Por ejemplo, en el caso de la relación de la cadena de suministro,
+las empresas permiten a sus socios conectarse a su red para
+compartir la base de datos y otra información relevante.<br>
+La RPV-<a href="#Extranet">Extranet</a> permite a las empresas
+compartir cierta información con sus socios, como ser, una
+aplicación específica de base de datos de clientes y nada más.<br>
+Si el equipo que trabaja en esta aplicación de base de datos consta
+de 10 personas de una compañía y 5 personas de la compañía asociada,
+entonces se crea una RPV segura sólo entre esta pequeña red de 10
+sistemas y los otros de 5 sistemas. No se comparten otros recursos
+de red, excepto la aplicación de la base de datos.<br>
+Esto permite a las empresas trabajar juntas en un entorno seguro y
+compartido, al tiempo que permite que su red interna esté segura y
+disponible sólo para los usuarios internos.<br>
+<br>
+<h2>Glosario:</h2>
+<a name="Extranet"></a>Extranet: <i>Red externa</i>.<br>
+LAN: <i>Local area network</i>.<br>
+<a name="RAL"></a>RAL: <i>Red de área local</i>.<br>
+RPV: <i>Red privada virtual</i>.<br>
+VPN: <i>Virtual private network</i>.<br>
+<br>
 <h2>Referencias:</h2>
 <ol>
  <li>Windows Help and Support: Configure a remote access VPN
