@@ -79,7 +79,7 @@ elegido se encarga del resto.<br>
 <div align="center"><img moz-do-not-send="true" src="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/esquema-02.png"
 alt="Alcance de una RPV" title="Alcance de una RPV." width="496"
 height="310"><br>
-</div>
+</div><br>
 En el caso de una <b>RPV privada y local</b>, una empresa que tiene
 un número pequeño de oficinas remotas, que desea conectarlas a todas
 ellas para convertirlas en una única red puede usar este tipo de
