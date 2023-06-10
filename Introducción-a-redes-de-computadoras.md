@@ -31,6 +31,24 @@ A network that connects one or more computers to a large network,
 such as a business network, using the Internet. A VPN is encrypted,
 so only authorized people have access to it. <br>
 <br>
+<h2>Antecedentes históricos</h2>
+La tecnología VPN se utilizó por primera vez en 1996 cuando un
+empleado de Microsoft desarrolló el protocolo PPTP para la familia
+de sistemas Windows NT y Windows 95 (consultar en <a
+href="https://es.wikipedia.org/wiki/PPTP" target="_blank">Wikipedia</a>).<br>
+El protocolo creó una conexión privada más segura entre un
+dispositivo de usuario y la internet. Y en Julio de 1999, se publicó
+<a href="https://datatracker.ietf.org/doc/html/rfc2637"
+target="_blank">su especificación</a> en <a href="#IETF">IETF</a>.<br>
+En el siguiente gráfico se muestra un ejemplo de conexión remota
+entre el <u>usuario remoto</u> y la infraestructura de una empresa:
+<u>oficina central</u> y <u>sede remota</u>.<br>
+<br>
+<div align="center"><img src="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/conexion-remota-pptp.jpg"
+title="Conexión remota con PPTP" alt="Conexión remota con PPTP."
+longdesc="Uso del protocolo PPTP." width="801" height="529"><br>
+</div>
+<br>
 <h2>Funcionamiento de una RPV</h2>
 Una RPV es dos o más computadoras conectadas a través de una
 conexión cifrada a través de Internet.<br>
