@@ -33,7 +33,8 @@ so only authorized people have access to it. <br>
 <br>
 <h2>Antecedentes históricos</h2>
 La tecnología VPN se utilizó por primera vez en 1996 cuando un
-empleado de Microsoft desarrolló el protocolo [PPTP](https://github.com/torvalds/linux/blob/master/drivers/net/ppp/pptp.c) para la familia
+empleado de Microsoft desarrolló el protocolo <a href="https://github.com/torvalds/linux/blob/master/drivers/net/ppp/pptp.c"
+target="_blank" moz-do-not-send="true">PPTP</a> para la familia
 de sistemas Windows NT y Windows 95 (consultar en <a
 href="https://es.wikipedia.org/wiki/PPTP" target="_blank">Wikipedia</a>).<br>
 El protocolo creó una conexión privada más segura entre un
