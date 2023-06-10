@@ -117,7 +117,7 @@ VPN: <i>Virtual private network</i>.<br>
 <br>
 <h2>Referencias:</h2>
 <ol>
- <li>Windows Help and Support: Configure a remote access VPN
+<li>Windows Help and Support: Configure a remote access VPN
 Server, O. S. Windows Server 2008 Standard.</li>
 <li>Una puerta de enlace de RAS como servidor VPN de un solo
 inquilino: <a
@@ -135,7 +135,11 @@ href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/
 target="_blank" moz-do-not-send="true">desde aquí</a>.</li>
 <li>¿Qué es una LAN?: <a
 href="https://www.cloudflare.com/es-es/learning/network-layer/what-is-a-lan/"
-target="_blank">leer aquí</a>.<br>
+target="_blank">leer aquí</a>.</li>
+<li>Gráfico 'pptp/vpn oficina central, oficina remota y usuarios':
+<a
+href="https://b0505925-a-f1f07a78-s-sites.googlegroups.com/a/oigaa.com/soporte/vpn/pptp-vpn---oficina-central-oficina-remota-y-usuarios/gif_1.gif"
+target="_blank">observar aquí</a>.<br>
 </li>
 <li>Install Remote Access as a VPN server: <a
 href="https://learn.microsoft.com/en-us/windows-server/remote/remote-access/get-started-install-ras-as-vpn"
@@ -147,8 +151,11 @@ target="_blank">leer aquí</a>.</li>
 href="https://en.wikipedia.org/wiki/Windows_service"
 target="_blank">leer aquí</a>.</li>
 <li>What is a VPN ?: <a
-href="https://www.expressvpn.com/what-is-vpn" target="_blank">leer
-aquí.</a><br>
+href="https://www.expressvpn.com/what-is-vpn" target="_blank">leer aquí.</a></li>
+<li>Frequently Asked Questions about Microsoft's PPTP
+Implementation: <a
+href="https://www.schneier.com/academic/pptp/faq/"
+target="_blank">leer aquí</a>.<br>
 </li>
 </ol>
 <br>
