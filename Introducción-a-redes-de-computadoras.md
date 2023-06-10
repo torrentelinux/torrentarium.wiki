@@ -75,11 +75,8 @@ elegido se encarga del resto.<br>
 <br>
 <h2>Referencias:</h2>
 <ol>
-<li>Windows Help and Support: Configure a remote access VPN
+ <li>Windows Help and Support: Configure a remote access VPN
 Server, O. S. Windows Server 2008 Standard.</li>
-<li>Install Remote Access as a VPN server: <a
-href="https://learn.microsoft.com/en-us/windows-server/remote/remote-access/get-started-install-ras-as-vpn"
-target="_blank">leer aquí</a>.</li>
 <li>Una puerta de enlace de RAS como servidor VPN de un solo
 inquilino: <a
 href="https://learn.microsoft.com/es-es/windows-server/remote/remote-access/vpn/vpn-top"
@@ -89,16 +86,27 @@ target="_blank" moz-do-not-send="true">Famatech</a>):
 descargar desde aquí <a
 href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/Radmin30es.chm"
 target="_blank" moz-do-not-send="true">Radmin30es.chm</a>.</li>
-<li>Libro <i><font face="Courier New, Courier, monospace">Los
-protocolos de comunicaciones</font></i> (Eugenio Martínez):
+<li>Libro <font face="Courier New, Courier, monospace">Los
+protocolos de comunicaciones</font> (Eugenio Martínez):
 descargar <a
 href="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/protocolos-2022.pdf"
 target="_blank" moz-do-not-send="true">desde aquí</a>.</li>
+<li>¿Qué es una LAN?: <a
+href="https://www.cloudflare.com/es-es/learning/network-layer/what-is-a-lan/"
+target="_blank">leer aquí</a>.<br>
+</li>
+<li>Install Remote Access as a VPN server: <a
+href="https://learn.microsoft.com/en-us/windows-server/remote/remote-access/get-started-install-ras-as-vpn"
+target="_blank">leer aquí</a>.</li>
 <li>VPNs: Your personal tunnel to privacy: <a
 href="https://www.emsisoft.com/en/blog/27485/vpn-privacy-2/"
 target="_blank">leer aquí</a>.</li>
-<li>Windows service: <a href="https://en.wikipedia.org/wiki/Windows_service" target="_blank">leer aquí</a>.</li>
-<li>What is a VPN ?: <a href="https://www.expressvpn.com/what-is-vpn" target="_blank">leer aquí.</a><br>
+<li>Windows service: <a
+href="https://en.wikipedia.org/wiki/Windows_service"
+target="_blank">leer aquí</a>.</li>
+<li>What is a VPN ?: <a
+href="https://www.expressvpn.com/what-is-vpn" target="_blank">leer
+aquí.</a><br>
 </li>
 </ol>
 <br>
