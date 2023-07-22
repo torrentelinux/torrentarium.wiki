@@ -7,6 +7,19 @@
 <br>
 <br>
 <br>
+Capítulo: Conectores
+
+* Programación en lenguaje C y C++: construcción de aplicaciones servidoras y clientes.
+* Uso de protocolos TCP/IP mediante el mecanismo de sockets.
+* Programación en GNU Linux:
+  * Funciones de <sys/socket.h>
+  * Herramienta de desarrollo: Apache NetBeans IDE.
+* Programación en Microsoft Windows:
+  * Funciones de <winsock2.h>
+  * Herramienta de desarrollo: Embarcadero RAD Studio.
+
+***
+
 <h2 class="title">Capítulo: Red privada virtual (RPV)</h2>
 <h4 class="title">Conexiones seguras entre equipos informáticos<img
 src="https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/vpn-logotipo02.jpg" alt="" width="250" height="240"
