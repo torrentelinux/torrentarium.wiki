@@ -7,7 +7,7 @@
 <br>
 <br>
 <br>
-Capítulo: Conectores
+<h2 class="title">Capítulo: Conectores</h2>
 
 * Programación en lenguaje C y C++: construcción de aplicaciones servidoras y clientes.
 * Uso de protocolos TCP/IP mediante el mecanismo de sockets.
