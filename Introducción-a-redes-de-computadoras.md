@@ -175,9 +175,9 @@ target="_blank">leer aquí</a>.</li>
 <li>Gráfico 'pptp/vpn oficina central, oficina remota y usuarios':
 <a
 href="https://b0505925-a-f1f07a78-s-sites.googlegroups.com/a/oigaa.com/soporte/vpn/pptp-vpn---oficina-central-oficina-remota-y-usuarios/gif_1.gif"
-target="_blank">observar aquí</a>.<br>
+target="_blank">observar aquí</a>.
 </li>
-<li>Biblioteca de funciones Winsock: <a href="https://en.wikipedia.org/wiki/Winsock" consultar aquí target="_blank"></a>.
+<li>Biblioteca de funciones Winsock: <a href="https://en.wikipedia.org/wiki/Winsock" target="_blank">consultar aquí</a>.
 </li>
 <li>Install Remote Access as a VPN server: <a
 href="https://learn.microsoft.com/en-us/windows-server/remote/remote-access/get-started-install-ras-as-vpn"
