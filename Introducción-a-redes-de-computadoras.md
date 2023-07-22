@@ -18,6 +18,9 @@
   * Funciones de _<winsock2.h>_
   * Herramienta de desarrollo: **Embarcadero RAD Studio**.
 
+Comunicación cliente/servidor orientada a la conexión (TCP)
+![Conexión cliente/servidor.](https://github.com/torrentelinux/torrentarium/blob/master/base/biblioteca/sockets-01.png)
+
 ***
 
 <h2 class="title">Capítulo: Red privada virtual (RPV)</h2>
