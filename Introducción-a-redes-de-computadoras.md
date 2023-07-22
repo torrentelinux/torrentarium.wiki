@@ -12,11 +12,11 @@
 * Programación en lenguaje C y C++: construcción de aplicaciones servidoras y clientes.
 * Uso de protocolos TCP/IP mediante el mecanismo de sockets.
 * Programación en GNU Linux:
-  * Funciones de <sys/socket.h>
-  * Herramienta de desarrollo: Apache NetBeans IDE.
+  * Funciones de _<sys/socket.h>_
+  * Herramienta de desarrollo: **Apache NetBeans IDE**.
 * Programación en Microsoft Windows:
-  * Funciones de <winsock2.h>
-  * Herramienta de desarrollo: Embarcadero RAD Studio.
+  * Funciones de _<winsock2.h>_
+  * Herramienta de desarrollo: **Embarcadero RAD Studio**.
 
 ***
 
