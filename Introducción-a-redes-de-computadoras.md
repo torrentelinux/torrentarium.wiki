@@ -202,5 +202,5 @@ target="_blank">"Sobre cómo ofrecer <u>servicios del sistema</u> y que éstos e
 <br>
 <hr size="2" width="62%"><a href="https://github.com/torrentelinux"
 target="_blank">Eugenio Martínez</a> * Redes de computadoras *
-Junio de 2023.<br>
+Abril de 2025.<br>
 <br>
