@@ -196,6 +196,9 @@ href="https://www.schneier.com/academic/pptp/faq/"
 target="_blank">leer aquí</a>.<br>
 </li>
 </ol>
+<h2>Capítulo: Redireccionamiento de puertos para ocultar servicios en la red</h2>
+Leer en el siguiente enlace el artículo <a href="https://gratis-4621032.webadorsite.com/redirigir"
+target="_blank">"Sobre cómo ofrecer <u>servicios del sistema</u> y que éstos estén ocultos en una red"</a>.
 <br>
 <hr size="2" width="62%"><a href="https://github.com/torrentelinux"
 target="_blank">Eugenio Martínez</a> * Redes de computadoras *
