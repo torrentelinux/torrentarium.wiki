@@ -206,6 +206,4 @@ Leer en el siguiente enlace el artículo <a href="https://basetorrente.blogspot.
 
 <br>
 <hr size="2" width="62%"><a href="https://github.com/torrentelinux"
-target="_blank">Eugenio Martínez</a> * Redes de computadoras *
-Abril de 2025.<br>
-<br>
+target="_blank">Eugenio Martínez</a> * Redes de computadoras * Diciembre de 2025.<br>
