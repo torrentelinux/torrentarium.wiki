@@ -200,6 +200,11 @@ target="_blank">leer aquí</a>.<br>
 Leer en el siguiente enlace el artículo <a href="https://gratis-4621032.webadorsite.com/redirigir"
 target="_blank">"Sobre cómo ofrecer <u>servicios del sistema</u> y que éstos estén ocultos en una red"</a>.
 <br>
+
+<h2>Capítulo: Diferencias entre Linux y Windows</h2>
+Leer en el siguiente enlace el artículo <a href="https://basetorrente.blogspot.com/2025/12/que-tiene-linux-que-no-tenga-windows.html" target="_blank">"¿Qué tiene Linux que no tenga Windows?"</a>.
+
+<br>
 <hr size="2" width="62%"><a href="https://github.com/torrentelinux"
 target="_blank">Eugenio Martínez</a> * Redes de computadoras *
 Abril de 2025.<br>
